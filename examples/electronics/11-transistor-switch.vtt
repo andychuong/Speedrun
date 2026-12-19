@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:01.039 --> 00:00:04.463
+In a bipolar transistor,
+a small current at one terminal
+
+00:00:04.463 --> 00:00:08.092
+controls a much larger
+current between the other two.
+
+00:00:08.092 --> 00:00:11.697
+In an N P N transistor,
+a small current into the base lets
+
+00:00:11.697 --> 00:00:15.555
+a motor's larger current flow
+from collector to emitter.
+
+00:00:15.555 --> 00:00:19.193
+A resistor in series with the
+base limits the base current.
+
+00:00:19.193 --> 00:00:21.993
+A transistor switch with
+no base current is off and
+
+00:00:21.993 --> 00:00:25.185
+blocks the collector current,
+so the motor stops.

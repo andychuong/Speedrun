@@ -61,6 +61,10 @@ export const symbol = z.union([
     state: z.enum(["plain", "on", "open", "overload"]),
   }),
   z.strictObject({
+    branches: z.array(z.enum(["resistor", "led", "lamp", "motor"])).length(2),
+    state: z.enum(["plain", "on", "open"]),
+  }),
+  z.strictObject({
     pin: z.enum(["pullUp", "pullDown", "floating"]),
     button: z.enum(["released", "pressed"]),
   }),

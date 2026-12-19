@@ -87,6 +87,35 @@ export function circuitLoop(
   return runs + sides + floor + at(left, 0, cell) + plus(left - 36, -14) + drawn;
 }
 
+/** A battery on the left drives two parts side by side, each on a branch of its own. */
+export function parallelBranches(
+  { branches, state }: Extract<DiagramSymbol, { branches: unknown }>,
+  accent: string,
+) {
+  const [left, right, top, bottom] = [-112, 112, -56, 62];
+  const columns = [8, right];
+  const middle = (top + bottom) / 2;
+  const drawn = branches
+    .map((part, i) => {
+      const x = columns[i] ?? right;
+      const gone = state === "open" && i === 1;
+      const lit = state === "on" || (state === "open" && i === 0);
+      const leads = wire(`M${x} ${top}V${middle - HALF}M${x} ${middle + HALF}V${bottom}`);
+      const body = gone
+        ? disc(x, middle - HALF, 7, rust) + disc(x, middle + HALF, 7, rust)
+        : upright(x, middle, parts[part](accent, lit));
+      return leads + body;
+    })
+    .join("");
+  const rails = wire(
+    `M${left} ${top}V-10M${left} 10V${bottom}M${left} ${top}H${right}M${left} ${bottom}H${right}`,
+  );
+  const [x0] = columns;
+  const joints = disc(x0 ?? 0, top, 6, ink) + disc(x0 ?? 0, bottom, 6, ink);
+  const flow = state === "plain" ? "" : arrowhead(-52, bottom, accent);
+  return rails + joints + flow + at(left, 0, cell) + plus(left - 36, -14) + drawn;
+}
+
 const question = (x: number, y: number) =>
   wire(`M${x - 10} ${y - 12}q0-12 10-12q11 0 11 10q0 8-11 13v7`, rust, 6) +
   disc(x, y + 24, 4.5, rust);
@@ -198,15 +227,15 @@ export const electronicSymbols = {
     wire("M66-26q-10 10 0 20q10 10 0 20", "#9AA0A6", 5),
 };
 
-export function isElectronic(
-  symbol: DiagramSymbol,
-): symbol is Extract<DiagramSymbol, { loop: unknown } | { pin: unknown }> {
-  return typeof symbol === "object" && ("loop" in symbol || "pin" in symbol);
+type Circuit = Extract<DiagramSymbol, { loop: unknown } | { branches: unknown } | { pin: unknown }>;
+
+export function isElectronic(symbol: DiagramSymbol): symbol is Circuit {
+  return (
+    typeof symbol === "object" && ("loop" in symbol || "branches" in symbol || "pin" in symbol)
+  );
 }
 
-export function drawCircuit(
-  symbol: Extract<DiagramSymbol, { loop: unknown } | { pin: unknown }>,
-  accent: string,
-) {
-  return "loop" in symbol ? circuitLoop(symbol, accent) : inputPin(symbol, accent);
+export function drawCircuit(symbol: Circuit, accent: string) {
+  if ("loop" in symbol) return circuitLoop(symbol, accent);
+  return "branches" in symbol ? parallelBranches(symbol, accent) : inputPin(symbol, accent);
 }

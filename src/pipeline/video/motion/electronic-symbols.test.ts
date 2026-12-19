@@ -2,7 +2,13 @@ import { describe, expect, it } from "vitest";
 import { renderDiagram } from "./diagram.ts";
 import { symbol } from "./diagram-symbol-schema.ts";
 import { diagramSymbol } from "./diagram-symbols.ts";
-import { CIRCUIT_SCALE, circuitLoop, electronicSymbols, inputPin } from "./electronic-symbols.ts";
+import {
+  CIRCUIT_SCALE,
+  circuitLoop,
+  electronicSymbols,
+  inputPin,
+  parallelBranches,
+} from "./electronic-symbols.ts";
 import { rasterize } from "./frames.ts";
 import { diagramScene } from "./scene-schema.ts";
 
@@ -25,6 +31,14 @@ describe("electronic diagrams", () => {
     expect(open).not.toContain(`fill="${teal}"`);
     expect(open).not.toContain("M-112 62H112");
     expect(open).toContain(rust);
+  });
+  it("keeps the first branch lit when the second branch is removed", () => {
+    const branches = ["lamp", "lamp"] as const;
+    const lit = (state: "plain" | "on" | "open") =>
+      parallelBranches({ branches: [...branches], state }, teal).split(`fill="${teal}"`).length - 1;
+    expect([lit("plain"), lit("on"), lit("open")]).toEqual([0, 2, 1]);
+    expect(parallelBranches({ branches: [...branches], state: "open" }, teal)).toContain(rust);
+    expect(symbol.safeParse({ branches: ["lamp"], state: "on" }).success).toBe(false);
   });
   it("marks an overloaded part without showing a flowing current", () => {
     const bare = circuitLoop({ loop: ["led"], state: "overload" }, teal);

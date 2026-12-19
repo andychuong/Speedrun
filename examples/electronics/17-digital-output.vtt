@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:01.035 --> 00:00:03.641
+A digital output pin is a microcontroller
+
+00:00:03.641 --> 00:00:06.341
+pin the program sets high or low.
+
+00:00:06.341 --> 00:00:09.610
+High is the supply voltage,
+such as five volts.
+
+00:00:09.610 --> 00:00:11.180
+Low is zero volts.
+
+00:00:11.180 --> 00:00:14.953
+An L E D with its resistor
+connects from the pin to ground.
+
+00:00:14.953 --> 00:00:16.812
+High lights the L E D.
+
+00:00:16.812 --> 00:00:18.234
+Low makes it dark.
+
+00:00:18.234 --> 00:00:20.270
+A digital output pin cannot hold a
+
+00:00:20.270 --> 00:00:22.624
+voltage between high and low.
+
+00:00:22.624 --> 00:00:24.374
+It is always one or the other.

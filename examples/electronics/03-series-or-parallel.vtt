@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:01.054 --> 00:00:02.895
+How components are joined decides
+
+00:00:02.895 --> 00:00:05.146
+how many paths the current has.
+
+00:00:05.146 --> 00:00:07.896
+A series connection joins
+components end to end,
+
+00:00:07.896 --> 00:00:10.324
+giving the current only one path.
+
+00:00:10.324 --> 00:00:13.473
+A parallel connection joins
+both ends of each component
+
+00:00:13.473 --> 00:00:17.153
+to the same two points,
+giving more than one path.
+
+00:00:17.153 --> 00:00:19.101
+The two differ in the number of paths:
+
+00:00:19.101 --> 00:00:21.702
+one in series, more than one in parallel.
+
+00:00:21.702 --> 00:00:25.352
+Series or parallel, the way of
+joining sets the number of paths.

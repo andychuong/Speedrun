@@ -1,6 +1,6 @@
 # Electronics course
 
-[Course file](course.json) · [Example videos](../../examples/electronics) · [How the pipeline works](../../docs/pipeline/README.md)
+[Course file](course.json) · [All 22 videos](../../examples/electronics/README.md) · [How the pipeline works](../../docs/pipeline/README.md)
 
 This course takes a beginner from the first battery circuit to a microcontroller. It has 18 lessons and 20 topics. LAE makes one video of about 30 seconds for each topic.
 
@@ -66,7 +66,7 @@ pnpm run pipeline --produce --course courses/electronics/course.json \
 
 To make only some lessons, copy the course file and delete the lessons that you do not want. The [example course file](../../examples/electronics/course.json) contains three lessons.
 
-To make the videos without an AI gateway key, use [session mode](../../docs/pipeline/README.md#prepare-the-scripts). LAE then writes each request to a file and waits for the answer. We made the three example videos this way.
+To make the videos without an AI gateway key, use [session mode](../../docs/pipeline/README.md#prepare-the-scripts). LAE then writes each request to a file and waits for the answer. We made the [example videos](../../examples/electronics/README.md) this way.
 
 ```sh
 pnpm run pipeline --produce --course examples/electronics/course.json \
@@ -95,22 +95,23 @@ Good goals name one decision and the detail that decides it. These goals extend 
 
 ## Circuit drawings
 
-The diagram renderer draws electronic parts and two kinds of circuit. A storyboard selects a drawing with the `symbol` field of a panel.
+The diagram renderer draws electronic parts and three kinds of circuit. A storyboard selects a drawing with the `symbol` field of a panel.
 
-![The parts, the battery loops and the input pin drawings that the renderer can draw.](../../docs/pipeline/circuit-symbols.png)
+![The parts, the battery loops, the input pins and the parallel branches that the renderer can draw.](../../docs/pipeline/circuit-symbols.png)
 
 | Symbol | Drawing |
 | --- | --- |
 | `"battery"`, `"resistor"`, `"led"`, `"diode"`, `"capacitor"`, `"switch"`, `"button"`, `"transistor"`, `"ground"`, `"chip"`, `"multimeter"`, `"breadboard"`, `"solderingIron"` | One part |
 | `{"loop": ["resistor", "led"], "state": "on"}` | A battery and one to three parts in a loop. The parts are `resistor`, `led`, `lamp` and `motor`. |
+| `{"branches": ["lamp", "lamp"], "state": "on"}` | A battery and two parts in parallel. Each part has a branch of its own. |
 | `{"pin": "pullUp", "button": "released"}` | A microcontroller input pin with a resistor and a button. |
 
 | Field | Value | Effect |
 | --- | --- | --- |
-| `state` | `plain` | Shows the loop without a result. |
+| `state` | `plain` | Shows the circuit without a result. |
 | | `on` | Shows the current and lights the LED or lamp. |
-| | `open` | Shows a break in the bottom wire. |
-| | `overload` | Marks the first part as overloaded. |
+| | `open` | Shows a break in the bottom wire of a loop. In parallel branches, removes the second part and keeps the first part lit. |
+| | `overload` | Marks the first part of a loop as overloaded. Parallel branches do not have this state. |
 | `pin` | `pullUp`, `pullDown` | Connects the resistor to the supply or to ground. The button connects to the other one. |
 | | `floating` | Leaves out the resistor. A released button gives an unknown reading. |
 | `button` | `released`, `pressed` | Sets the reading that the pin shows. |

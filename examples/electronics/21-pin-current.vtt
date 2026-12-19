@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:01.027 --> 00:00:03.850
+A pin current limit is
+the largest current one
+
+00:00:03.850 --> 00:00:07.213
+microcontroller pin can safely supply,
+from a few to
+
+00:00:07.213 --> 00:00:10.646
+about forty milliamperes
+depending on the chip.
+
+00:00:10.646 --> 00:00:14.220
+A motor needs more than that,
+so a transistor must switch it.
+
+00:00:14.220 --> 00:00:16.932
+The pin drives the transistor,
+and the transistor
+
+00:00:16.932 --> 00:00:20.080
+carries the motor's current
+from the power supply.
+
+00:00:20.080 --> 00:00:21.870
+A pin current limit matters.
+
+00:00:21.870 --> 00:00:24.002
+Drawing more than the rated current from
+
+00:00:24.002 --> 00:00:26.333
+a pin can damage the microcontroller.
