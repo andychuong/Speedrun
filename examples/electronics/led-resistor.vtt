@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:01.032 --> 00:00:03.206
+A current-limiting resistor in series
+
+00:00:03.206 --> 00:00:05.530
+keeps an L E D's current safe.
+
+00:00:05.530 --> 00:00:08.687
+Its value is the supply
+voltage minus the L E D's
+
+00:00:08.687 --> 00:00:12.028
+forward voltage, divided by the current.
+
+00:00:12.028 --> 00:00:14.832
+A typical red L E D is safe at about two
+
+00:00:14.832 --> 00:00:18.066
+volts and zero point zero two amperes.
+
+00:00:18.066 --> 00:00:20.142
+On five volts, three volts remain,
+
+00:00:20.142 --> 00:00:22.233
+giving one hundred fifty ohms.
+
+00:00:22.233 --> 00:00:24.819
+A current-limiting resistor is essential.
+
+00:00:24.819 --> 00:00:27.279
+An L E D seems to limit its own current,
+
+00:00:27.279 --> 00:00:29.143
+but alone it can burn out.

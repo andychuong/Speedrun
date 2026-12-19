@@ -1,5 +1,6 @@
 import { diagramSymbol } from "./diagram-symbols.ts";
 import { diagramType } from "./diagram-type.ts";
+import { CIRCUIT_SCALE, isElectronic } from "./electronic-symbols.ts";
 import { FRAME_HEIGHT, FRAME_WIDTH } from "./frames.ts";
 import { fitLine, fitText, writeText } from "./layout.ts";
 import { at, ease, fade, line } from "./motion-theme.ts";
@@ -79,7 +80,8 @@ function drawPanel(
   const { symbol, caption } = panel;
   const y = caption || other?.caption ? 348 : 389;
   const heading = tag(panel.label, x, symbol || other?.symbol ? y - 164 : y - 101, accent);
-  const art = symbol ? at(x, y + 10, diagramSymbol(symbol, accent, other?.symbol), 1.25) : "";
+  const scale = symbol && isElectronic(symbol) ? CIRCUIT_SCALE : 1.25;
+  const art = symbol ? at(x, y + 10, diagramSymbol(symbol, accent, other?.symbol), scale) : "";
   const text = termStrip(panel, x, symbol ? y + 176 : y + 25, change, seconds, paired);
   const below = caption
     ? writeText(

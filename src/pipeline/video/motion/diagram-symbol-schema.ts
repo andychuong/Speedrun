@@ -29,6 +29,19 @@ const pictogram = z.enum([
   "proton",
   "neutron",
   "electron",
+  "battery",
+  "resistor",
+  "led",
+  "diode",
+  "capacitor",
+  "switch",
+  "button",
+  "transistor",
+  "ground",
+  "chip",
+  "multimeter",
+  "breadboard",
+  "solderingIron",
 ]);
 const particleCount = z.int().min(0).max(12);
 const protons = particleCount.min(1);
@@ -40,5 +53,16 @@ export const symbol = z.union([
   }),
   z.strictObject({ protons, neutrons: particleCount }),
   z.strictObject({ protons, electrons: particleCount }),
+  z.strictObject({
+    loop: z
+      .array(z.enum(["resistor", "led", "lamp", "motor"]))
+      .min(1)
+      .max(3),
+    state: z.enum(["plain", "on", "open", "overload"]),
+  }),
+  z.strictObject({
+    pin: z.enum(["pullUp", "pullDown", "floating"]),
+    button: z.enum(["released", "pressed"]),
+  }),
 ]);
 export type DiagramSymbol = z.infer<typeof symbol>;
