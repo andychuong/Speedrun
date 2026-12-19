@@ -1,5 +1,6 @@
 import { atomicSymbols, particleRows, placeParticle } from "./atomic-symbols.ts";
 import type { DiagramSymbol } from "./diagram-symbol-schema.ts";
+import { drawCircuit, electronicSymbols, isElectronic } from "./electronic-symbols.ts";
 import { disc, line, repeat } from "./motion-theme.ts";
 
 const ink = "#191918";
@@ -26,6 +27,7 @@ function cube(x: number, y: number, color: string) {
 
 const symbols: Record<Extract<DiagramSymbol, string>, (accent: string) => string> = {
   ...atomicSymbols,
+  ...electronicSymbols,
   waterDrop: () =>
     solid("M0-77C-13-43-54-5-54 23a54 54 0 0 0 108 0C54-5 13-43 0-77Z", "#8FCAEF") +
     stroke("M-31 15Q-35 37-13 47", white, 9),
@@ -110,5 +112,6 @@ const symbols: Record<Extract<DiagramSymbol, string>, (accent: string) => string
 
 export function diagramSymbol(symbol: DiagramSymbol, accent: string, other?: DiagramSymbol) {
   if (typeof symbol === "string") return symbols[symbol](accent);
+  if (isElectronic(symbol)) return drawCircuit(symbol, accent);
   return "particle" in symbol ? placeParticle(symbol) : particleRows(symbol, other);
 }

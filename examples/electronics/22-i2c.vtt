@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:01.044 --> 00:00:03.788
+An I two C bus connects
+a microcontroller to
+
+00:00:03.788 --> 00:00:06.471
+many devices with just two signal wires:
+
+00:00:06.471 --> 00:00:08.179
+the data line, S D A,
+
+00:00:08.179 --> 00:00:10.562
+and the clock line, S C L.
+
+00:00:10.562 --> 00:00:13.043
+A sensor and a display share the bus.
+
+00:00:13.043 --> 00:00:14.444
+Each has its own address,
+
+00:00:14.444 --> 00:00:15.991
+and the controller starts every
+
+00:00:15.991 --> 00:00:18.200
+message with the address it wants.
+
+00:00:18.200 --> 00:00:21.165
+An I two C bus needs
+every address to differ.
+
+00:00:21.165 --> 00:00:24.563
+Two devices with the same
+address cannot be told apart.

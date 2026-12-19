@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:01.042 --> 00:00:03.449
+An analog-to-digital converter turns an
+
+00:00:03.449 --> 00:00:06.096
+input pin's voltage into a whole number:
+
+00:00:06.096 --> 00:00:09.406
+the input voltage divided
+by the reference voltage,
+
+00:00:09.406 --> 00:00:11.456
+times the largest count.
+
+00:00:11.456 --> 00:00:13.413
+A ten-bit converter reads from zero
+
+00:00:13.413 --> 00:00:15.596
+to one thousand twenty-three.
+
+00:00:15.596 --> 00:00:17.210
+With a five volt reference,
+
+00:00:17.210 --> 00:00:20.535
+two point five volts reads
+about five hundred twelve.
+
+00:00:20.535 --> 00:00:24.347
+Analog-to-digital conversion
+stops rising at the reference.
+
+00:00:24.347 --> 00:00:27.154
+A higher voltage,
+within the pin's rated range,
+
+00:00:27.154 --> 00:00:29.128
+still reads the largest count.

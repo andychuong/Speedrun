@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:01.032 --> 00:00:04.627
+A pull-up resistor connects an
+input pin to the supply voltage,
+
+00:00:04.627 --> 00:00:07.946
+so the pin reads high when
+nothing else drives it.
+
+00:00:07.946 --> 00:00:09.840
+Many microcontrollers have built-in
+
+00:00:09.840 --> 00:00:12.047
+ones that the program turns on.
+
+00:00:12.047 --> 00:00:14.474
+A button is wired from the pin to ground.
+
+00:00:14.474 --> 00:00:17.081
+Released, the resistor holds the pin high.
+
+00:00:17.081 --> 00:00:19.090
+Pressed, the button pulls it low.
+
+00:00:19.090 --> 00:00:22.525
+A pull-up resistor makes the
+released reading reliable.
+
+00:00:22.525 --> 00:00:24.677
+Without it, the released pin floats,
+
+00:00:24.677 --> 00:00:26.791
+reading high or low unpredictably.

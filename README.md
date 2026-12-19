@@ -4,7 +4,34 @@ LAE makes a video course from a learning goal. Each topic has a separate video w
 
 This branch uses English. For courses in Spanish, use the [Spanish branch](https://github.com/AustinAWay/Speedrun/tree/spanish).
 
+## Learn electronics
+
+This fork adds a course for people who want to build their own circuits. It has 18 lessons, from the first battery circuit to a microcontroller: circuit basics, components, tools for the workbench, and microcontroller pins.
+
+The course has [22 videos](examples/electronics/README.md). Each video explains one idea in about 30 seconds. Here are three of them. Select a picture to open the video. Select **CC** to read the captions.
+
+| [Will the LED light?][loop] | [Which resistor does the LED need?][led] | [Why does the button read nonsense?][pullup] |
+| :---: | :---: | :---: |
+| [![Two drawings of a battery, a resistor and an LED. The second drawing has a break in one wire.](examples/electronics/01-closed-circuit.png)][loop] | [![An LED with a resistor carries a safe current. An LED with no resistor can burn out.](examples/electronics/07-led-resistor.png)][led] | [![An input pin with a pull-up resistor gives a reliable reading. A pin with no resistor floats.](examples/electronics/18-pull-up.png)][pullup] |
+| [MP4][loop] · [CC](examples/electronics/01-closed-circuit.vtt "English captions for the closed circuit") | [MP4][led] · [CC](examples/electronics/07-led-resistor.vtt "English captions for the LED resistor") | [MP4][pullup] · [CC](examples/electronics/18-pull-up.vtt "English captions for the pull-up resistor") |
+
+[loop]: examples/electronics/01-closed-circuit.mp4
+[led]: examples/electronics/07-led-resistor.mp4
+[pullup]: examples/electronics/18-pull-up.mp4
+
+[All 22 videos](examples/electronics/README.md) · [All 18 lessons and how to make the videos](courses/electronics/README.md) · [Course file](courses/electronics/course.json) · [Circuit drawings](courses/electronics/README.md#circuit-drawings)
+
+To prepare the script prompts for the whole course without credentials, use this command.
+
+```sh
+pnpm run pipeline --produce --course courses/electronics/course.json --out .storage/electronics
+```
+
+The diagram renderer can draw electronic parts, battery loops, parallel branches and microcontroller input pins. A storyboard selects each drawing by name.
+
 ## Three short science lessons
+
+These lessons come from the original project.
 
 Each video explains one idea in about 30 seconds. Select a picture to play the video. Select **CC** to read the captions.
 

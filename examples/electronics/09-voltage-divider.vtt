@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:01.035 --> 00:00:03.989
+A voltage divider is two
+resistors in series that
+
+00:00:03.989 --> 00:00:07.044
+turn a larger voltage into a smaller one.
+
+00:00:07.044 --> 00:00:10.452
+The output, across the second resistor,
+equals the input
+
+00:00:10.452 --> 00:00:14.238
+times the second resistance,
+divided by the sum of both.
+
+00:00:14.238 --> 00:00:17.230
+Two equal resistors give
+half the input voltage,
+
+00:00:17.230 --> 00:00:19.961
+so ten volts in gives five volts out.
+
+00:00:19.961 --> 00:00:22.152
+A voltage divider holds this only while
+
+00:00:22.152 --> 00:00:24.687
+the load draws very little current.
+
+00:00:24.687 --> 00:00:26.760
+A heavy load pulls the output lower.

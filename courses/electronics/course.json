@@ -1,0 +1,1375 @@
+{
+  "courseName": "Electronics from the first circuit to a microcontroller",
+  "courseCode": "ELEC",
+  "subject": "Electronics",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Circuit basics",
+      "lessons": [
+        {
+          "id": "ELEC-1",
+          "title": "Will the LED light?",
+          "statement": "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+          "atoms": [
+            "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-1::loop",
+              "term": "Closed circuit",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+              "atoms": [
+                "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+                "Current flows only while the loop is complete.",
+                "A break anywhere in the loop makes an open circuit, and the current stops everywhere in that loop."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "A break anywhere in the loop makes an open circuit, and the current stops everywhere in that loop."
+              },
+              "learnerCan": "Decide whether an LED in a drawn battery circuit lights by tracing whether the loop from one battery terminal back to the other is complete.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+                      "Current flows only while the loop is complete."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": ["Current flows only while the loop is complete."]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "A break anywhere in the loop makes an open circuit, and the current stops everywhere in that loop."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/what-is-a-circuit",
+                "https://en.wikipedia.org/wiki/Electrical_network"
+              ]
+            }
+          ],
+          "bigIdea": "Trace the loop. Compare two drawings of a battery, a resistor and an LED, with one wire removed in the second drawing."
+        },
+        {
+          "id": "ELEC-2",
+          "title": "How much current flows?",
+          "statement": "Ohm's law states that the current through a resistor equals the voltage across it divided by its resistance.",
+          "atoms": [
+            "Ohm's law states that the current through a resistor equals the voltage across it divided by its resistance."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-2::ohm",
+              "term": "Ohm's law",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "Ohm's law states that the current through a resistor equals the voltage across it divided by its resistance.",
+              "atoms": [
+                "Ohm's law states that the current through a resistor equals the voltage across it divided by its resistance.",
+                "Voltage is measured in volts, current in amperes and resistance in ohms.",
+                "At the same voltage, doubling the resistance halves the current.",
+                "Ohm's law holds for a component whose resistance stays constant, such as a resistor. An LED or another diode does not follow it."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "Ohm's law holds for a component whose resistance stays constant, such as a resistor. An LED or another diode does not follow it."
+              },
+              "learnerCan": "Calculate the current through a resistor from the voltage across it and its resistance. Predict how the current changes when only the resistance changes.",
+              "type": "principle",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "the rule",
+                    "statements": [
+                      "Ohm's law states that the current through a resistor equals the voltage across it divided by its resistance."
+                    ]
+                  },
+                  {
+                    "beat": "what each part means",
+                    "statements": [
+                      "Voltage is measured in volts, current in amperes and resistance in ohms.",
+                      "At the same voltage, doubling the resistance halves the current."
+                    ]
+                  },
+                  {
+                    "beat": "where it stops holding",
+                    "statements": [
+                      "Ohm's law holds for a component whose resistance stays constant, such as a resistor. An LED or another diode does not follow it."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law",
+                "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+                "https://en.wikipedia.org/wiki/Ohm%27s_law"
+              ]
+            }
+          ],
+          "bigIdea": "Divide the voltage by the resistance. Compare the same battery across one resistor and across a resistor of twice the value."
+        },
+        {
+          "id": "ELEC-3",
+          "title": "One path or two?",
+          "statement": "Components are in series when they connect end to end, so that the current has only one path.",
+          "atoms": [
+            "Components are in series when they connect end to end, so that the current has only one path."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-3::series",
+              "term": "Series connection",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "Components are in series when they connect end to end, so that the current has only one path.",
+              "atoms": [
+                "Components are in series when they connect end to end, so that the current has only one path.",
+                "The same current flows through every component in a series connection.",
+                "If one component in a series connection is removed, the current stops in all of them."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "contrast",
+                "compareWith": "ELEC-3::parallel",
+                "decidingProperty": "the number of paths the current can take"
+              },
+              "learnerCan": "Classify two components in a drawn circuit as in series by checking that the current has only one path through both.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "Components are in series when they connect end to end, so that the current has only one path.",
+                      "The same current flows through every component in a series connection."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "The same current flows through every component in a series connection."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "If one component in a series connection is removed, the current stops in all of them."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/series-and-parallel-circuits",
+                "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+                "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+              ]
+            },
+            {
+              "id": "ELEC-3::parallel",
+              "term": "Parallel connection",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "Components are in parallel when both ends of each one connect to the same two points, so that the current has more than one path.",
+              "atoms": [
+                "Components are in parallel when both ends of each one connect to the same two points, so that the current has more than one path.",
+                "Components in parallel have the same voltage across them.",
+                "If one component in a parallel connection is removed, current still flows through the others."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "contrast",
+                "compareWith": "ELEC-3::series",
+                "decidingProperty": "the number of paths the current can take"
+              },
+              "learnerCan": "Classify two components in a drawn circuit as in parallel by checking that each one has its own path between the same two points.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "Components are in parallel when both ends of each one connect to the same two points, so that the current has more than one path.",
+                      "Components in parallel have the same voltage across them."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": ["Components in parallel have the same voltage across them."]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "If one component in a parallel connection is removed, current still flows through the others."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/series-and-parallel-circuits",
+                "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+                "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+              ]
+            }
+          ],
+          "bigIdea": "Count the paths. Compare two bulbs joined end to end with two bulbs that each connect straight across the battery."
+        },
+        {
+          "id": "ELEC-4",
+          "title": "Why the wire gets hot",
+          "statement": "A short circuit is a path of very low resistance that connects the two terminals of a power source directly.",
+          "atoms": [
+            "A short circuit is a path of very low resistance that connects the two terminals of a power source directly."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-4::short",
+              "term": "Short circuit",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A short circuit is a path of very low resistance that connects the two terminals of a power source directly.",
+              "atoms": [
+                "A short circuit is a path of very low resistance that connects the two terminals of a power source directly.",
+                "With almost no resistance to limit it, a very large current flows through a short circuit.",
+                "The large current heats the wires and the power source, and it can damage them or start a fire."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "misrule",
+                "mistakenBelief": "A short circuit is any circuit that uses short wires."
+              },
+              "learnerCan": "Decide whether a drawn circuit is a short circuit by checking whether any path joins the two battery terminals without passing through a component that has resistance.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A short circuit is a path of very low resistance that connects the two terminals of a power source directly.",
+                      "With almost no resistance to limit it, a very large current flows through a short circuit."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "With almost no resistance to limit it, a very large current flows through a short circuit.",
+                      "The large current heats the wires and the power source, and it can damage them or start a fire."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "A short circuit is a path of very low resistance that connects the two terminals of a power source directly."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/what-is-a-circuit",
+                "https://en.wikipedia.org/wiki/Short_circuit"
+              ]
+            }
+          ],
+          "bigIdea": "Look for a path with nothing to limit the current. Compare a battery that powers a bulb with the same battery after a bare wire joins its two terminals."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Components",
+      "lessons": [
+        {
+          "id": "ELEC-5",
+          "title": "Which resistor does the LED need?",
+          "statement": "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value.",
+          "atoms": [
+            "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-5::led-resistor",
+              "term": "Current-limiting resistor",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value.",
+              "atoms": [
+                "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value.",
+                "To choose the resistor, subtract the LED's forward voltage from the supply voltage, then divide the result by the current you want.",
+                "A typical red LED has a forward voltage of about 2 volts and a safe working current of about 20 milliamperes.",
+                "An LED connected to a supply without a resistor can draw too much current and burn out."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "misrule",
+                "mistakenBelief": "An LED can connect straight to a battery because the LED limits its own current."
+              },
+              "learnerCan": "Calculate the series resistor for an LED from the supply voltage, the LED's forward voltage and the current you want.",
+              "type": "procedure",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "when to use it",
+                    "statements": [
+                      "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value."
+                    ]
+                  },
+                  {
+                    "beat": "the steps on a worked case",
+                    "statements": [
+                      "To choose the resistor, subtract the LED's forward voltage from the supply voltage, then divide the result by the current you want.",
+                      "A typical red LED has a forward voltage of about 2 volts and a safe working current of about 20 milliamperes."
+                    ]
+                  },
+                  {
+                    "beat": "the common mistake",
+                    "statements": [
+                      "An LED connected to a supply without a resistor can draw too much current and burn out."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "LED",
+                    "say": "L E D",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds",
+                "https://learn.sparkfun.com/tutorials/resistors",
+                "https://learn.adafruit.com/all-about-leds",
+                "https://en.wikipedia.org/wiki/LED_circuit"
+              ]
+            }
+          ],
+          "bigIdea": "Subtract, then divide. Work the resistor for a red LED on a 5 volt supply, then show what happens with no resistor."
+        },
+        {
+          "id": "ELEC-6",
+          "title": "Which way round does the LED go?",
+          "statement": "A diode is a component that lets current flow in one direction only.",
+          "atoms": ["A diode is a component that lets current flow in one direction only."],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-6::diode",
+              "term": "Diode",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A diode is a component that lets current flow in one direction only.",
+              "atoms": [
+                "A diode is a component that lets current flow in one direction only.",
+                "Current flows through a diode from its anode to its cathode.",
+                "An LED is a diode that gives off light when current flows through it.",
+                "On a new through-hole LED, the longer lead is the anode.",
+                "A diode connected backwards blocks the current."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "A diode connected backwards blocks the current."
+              },
+              "learnerCan": "Decide whether an LED lights from the direction it faces in a drawn circuit. The anode must face the positive side of the supply.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A diode is a component that lets current flow in one direction only.",
+                      "Current flows through a diode from its anode to its cathode."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "An LED is a diode that gives off light when current flows through it.",
+                      "On a new through-hole LED, the longer lead is the anode."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": ["A diode connected backwards blocks the current."]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "LED",
+                    "say": "L E D",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/diodes",
+                "https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds",
+                "https://learn.sparkfun.com/tutorials/polarity",
+                "https://en.wikipedia.org/wiki/Diode"
+              ]
+            }
+          ],
+          "bigIdea": "Follow the current from anode to cathode. Compare an LED with its longer lead toward the positive terminal with the same LED turned around."
+        },
+        {
+          "id": "ELEC-7",
+          "title": "Half the voltage from two resistors",
+          "statement": "A voltage divider is two resistors in series that turn a larger voltage into a smaller one.",
+          "atoms": [
+            "A voltage divider is two resistors in series that turn a larger voltage into a smaller one."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-7::divider",
+              "term": "Voltage divider",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A voltage divider is two resistors in series that turn a larger voltage into a smaller one.",
+              "atoms": [
+                "A voltage divider is two resistors in series that turn a larger voltage into a smaller one.",
+                "The output voltage, measured across the second resistor, equals the input voltage multiplied by the second resistance and divided by the sum of both resistances.",
+                "Two equal resistors give an output of half the input voltage.",
+                "The rule holds only while the load draws very little current from the output. A heavy load pulls the output voltage lower."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "The rule holds only while the load draws very little current from the output. A heavy load pulls the output voltage lower."
+              },
+              "learnerCan": "Calculate the output voltage of a two-resistor divider. Predict how the output changes when only the second resistor changes.",
+              "type": "principle",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "the rule",
+                    "statements": [
+                      "A voltage divider is two resistors in series that turn a larger voltage into a smaller one.",
+                      "The output voltage, measured across the second resistor, equals the input voltage multiplied by the second resistance and divided by the sum of both resistances."
+                    ]
+                  },
+                  {
+                    "beat": "what each part means",
+                    "statements": ["Two equal resistors give an output of half the input voltage."]
+                  },
+                  {
+                    "beat": "where it stops holding",
+                    "statements": [
+                      "The rule holds only while the load draws very little current from the output. A heavy load pulls the output voltage lower."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/voltage-dividers",
+                "https://en.wikipedia.org/wiki/Voltage_divider"
+              ]
+            }
+          ],
+          "bigIdea": "The output is the second resistor's share of the total resistance. Compare two equal resistors with a pair in which the second is three times the first."
+        },
+        {
+          "id": "ELEC-8",
+          "title": "A component that stores charge",
+          "statement": "A capacitor is a component that stores electric charge on two conducting plates separated by an insulator.",
+          "atoms": [
+            "A capacitor is a component that stores electric charge on two conducting plates separated by an insulator."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-8::capacitor",
+              "term": "Capacitor",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A capacitor is a component that stores electric charge on two conducting plates separated by an insulator.",
+              "atoms": [
+                "A capacitor is a component that stores electric charge on two conducting plates separated by an insulator.",
+                "A capacitor charges when a voltage is connected across it, and it can release the stored energy later.",
+                "Capacitance is measured in farads. A larger capacitance stores more charge at the same voltage.",
+                "Once it is fully charged, a capacitor blocks steady direct current."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "Once it is fully charged, a capacitor blocks steady direct current."
+              },
+              "learnerCan": "Decide whether current still flows into a capacitor from whether its voltage has reached the supply voltage.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A capacitor is a component that stores electric charge on two conducting plates separated by an insulator.",
+                      "Capacitance is measured in farads. A larger capacitance stores more charge at the same voltage."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "A capacitor charges when a voltage is connected across it, and it can release the stored energy later."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "Once it is fully charged, a capacitor blocks steady direct current."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/capacitors",
+                "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+                "https://en.wikipedia.org/wiki/Capacitor"
+              ]
+            }
+          ],
+          "bigIdea": "A capacitor fills, then stops the flow. Compare a capacitor at the moment a battery connects with the same capacitor after it has fully charged."
+        },
+        {
+          "id": "ELEC-9",
+          "title": "A small current switches a large one",
+          "statement": "A bipolar transistor is a semiconductor component in which a small current at one terminal controls a much larger current between the other two terminals.",
+          "atoms": [
+            "A bipolar transistor is a semiconductor component in which a small current at one terminal controls a much larger current between the other two terminals."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-9::transistor",
+              "term": "Transistor switch",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A bipolar transistor is a semiconductor component in which a small current at one terminal controls a much larger current between the other two terminals.",
+              "atoms": [
+                "A bipolar transistor is a semiconductor component in which a small current at one terminal controls a much larger current between the other two terminals.",
+                "In an NPN transistor, a small current into the base lets a larger current flow from the collector to the emitter.",
+                "With no base current, the transistor is off and blocks the collector current.",
+                "A resistor in series with the base limits the base current."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "With no base current, the transistor is off and blocks the collector current."
+              },
+              "learnerCan": "Decide whether a load switched by an NPN transistor is on from whether current flows into the transistor's base.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A bipolar transistor is a semiconductor component in which a small current at one terminal controls a much larger current between the other two terminals.",
+                      "In an NPN transistor, a small current into the base lets a larger current flow from the collector to the emitter."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "In an NPN transistor, a small current into the base lets a larger current flow from the collector to the emitter.",
+                      "A resistor in series with the base limits the base current."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "With no base current, the transistor is off and blocks the collector current."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "NPN",
+                    "say": "N P N",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/transistors",
+                "https://en.wikipedia.org/wiki/Bipolar_junction_transistor",
+                "https://docs.arduino.cc/learn/electronics/transistor-motor-control/"
+              ]
+            }
+          ],
+          "bigIdea": "The base decides. Compare a motor circuit while current flows into the base with the same circuit after the base current stops."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "At the workbench",
+      "lessons": [
+        {
+          "id": "ELEC-10",
+          "title": "Which holes are connected?",
+          "statement": "A breadboard row is a group of five holes joined by one metal clip under the board, so that leads pushed into the same row are connected.",
+          "atoms": [
+            "A breadboard row is a group of five holes joined by one metal clip under the board, so that leads pushed into the same row are connected."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-10::breadboard",
+              "term": "Breadboard row",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A breadboard row is a group of five holes joined by one metal clip under the board, so that leads pushed into the same row are connected.",
+              "atoms": [
+                "A breadboard row is a group of five holes joined by one metal clip under the board, so that leads pushed into the same row are connected.",
+                "A solderless breadboard lets you build and change a circuit without solder.",
+                "The gap along the centre separates the two sides, so a row on one side does not connect to the row across from it.",
+                "The power rails along the long edges connect along their length, although some full-size boards split each rail in the middle."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "The gap along the centre separates the two sides, so a row on one side does not connect to the row across from it."
+              },
+              "learnerCan": "Decide whether two component leads on a breadboard are connected from the holes they sit in.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A breadboard row is a group of five holes joined by one metal clip under the board, so that leads pushed into the same row are connected.",
+                      "A solderless breadboard lets you build and change a circuit without solder."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "A breadboard row is a group of five holes joined by one metal clip under the board, so that leads pushed into the same row are connected."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "The gap along the centre separates the two sides, so a row on one side does not connect to the row across from it.",
+                      "The power rails along the long edges connect along their length, although some full-size boards split each rail in the middle."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard",
+                "https://en.wikipedia.org/wiki/Breadboard",
+                "https://learn.adafruit.com/breadboards-for-beginners"
+              ]
+            }
+          ],
+          "bigIdea": "Leads in the same row of five are joined. Compare two leads in one row with two leads that face each other across the centre gap."
+        },
+        {
+          "id": "ELEC-11",
+          "title": "Across the part or in line with it?",
+          "statement": "A voltage measurement reads the difference between two points, so the multimeter's probes touch both ends of the component and the meter sits in parallel with it.",
+          "atoms": [
+            "A voltage measurement reads the difference between two points, so the multimeter's probes touch both ends of the component and the meter sits in parallel with it."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-11::voltage",
+              "term": "Voltage measurement",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A voltage measurement reads the difference between two points, so the multimeter's probes touch both ends of the component and the meter sits in parallel with it.",
+              "atoms": [
+                "A voltage measurement reads the difference between two points, so the multimeter's probes touch both ends of the component and the meter sits in parallel with it.",
+                "The circuit stays connected and powered while you measure a voltage.",
+                "A meter set to measure voltage has a very high resistance, so almost no current flows through it."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "contrast",
+                "compareWith": "ELEC-11::current",
+                "decidingProperty": "whether the meter connects across the component or in line with it"
+              },
+              "learnerCan": "Show where the probes go to measure the voltage of one component in a drawn circuit: one probe on each end of the component.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A voltage measurement reads the difference between two points, so the multimeter's probes touch both ends of the component and the meter sits in parallel with it."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "The circuit stays connected and powered while you measure a voltage."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "A meter set to measure voltage has a very high resistance, so almost no current flows through it."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter",
+                "https://en.wikipedia.org/wiki/Multimeter",
+                "https://learn.adafruit.com/multimeters",
+                "https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments"
+              ]
+            },
+            {
+              "id": "ELEC-11::current",
+              "term": "Current measurement",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A current measurement reads the flow through one point, so you break the circuit and connect the multimeter in series, in line with the component.",
+              "atoms": [
+                "A current measurement reads the flow through one point, so you break the circuit and connect the multimeter in series, in line with the component.",
+                "A meter set to measure current has a very low resistance.",
+                "A meter set to current and connected across a power source makes a short circuit that can blow the meter's fuse."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "contrast",
+                "compareWith": "ELEC-11::voltage",
+                "decidingProperty": "whether the meter connects across the component or in line with it"
+              },
+              "learnerCan": "Show where the meter goes to measure the current through one component in a drawn circuit: in a gap in the loop, in line with the component.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A current measurement reads the flow through one point, so you break the circuit and connect the multimeter in series, in line with the component."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": ["A meter set to measure current has a very low resistance."]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "A meter set to current and connected across a power source makes a short circuit that can blow the meter's fuse."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter",
+                "https://en.wikipedia.org/wiki/Multimeter",
+                "https://learn.adafruit.com/multimeters",
+                "https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments"
+              ]
+            }
+          ],
+          "bigIdea": "Voltage is measured across, current is measured through. Compare probes on both ends of a resistor with a meter placed in a gap in the loop."
+        },
+        {
+          "id": "ELEC-12",
+          "title": "Heat the joint, not the solder",
+          "statement": "Soldering joins a component lead to a circuit-board pad with a melted metal alloy called solder.",
+          "atoms": [
+            "Soldering joins a component lead to a circuit-board pad with a melted metal alloy called solder."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-12::solder",
+              "term": "Soldering a through-hole joint",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "Soldering joins a component lead to a circuit-board pad with a melted metal alloy called solder.",
+              "atoms": [
+                "Soldering joins a component lead to a circuit-board pad with a melted metal alloy called solder.",
+                "Hold the tip of the iron against both the pad and the lead for a second or two, then feed solder into the joint.",
+                "A good joint is smooth and shaped like a small cone that covers the pad.",
+                "A cold joint forms when the pad or the lead is not hot enough. It looks dull or rounded like a ball, and it connects poorly."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "misrule",
+                "mistakenBelief": "Melt the solder onto the iron's tip first, then carry it to the joint."
+              },
+              "learnerCan": "Order the steps of soldering a through-hole joint, and tell a good joint from a cold joint by its shape and surface.",
+              "type": "procedure",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "when to use it",
+                    "statements": [
+                      "Soldering joins a component lead to a circuit-board pad with a melted metal alloy called solder."
+                    ]
+                  },
+                  {
+                    "beat": "the steps on a worked case",
+                    "statements": [
+                      "Hold the tip of the iron against both the pad and the lead for a second or two, then feed solder into the joint.",
+                      "A good joint is smooth and shaped like a small cone that covers the pad."
+                    ]
+                  },
+                  {
+                    "beat": "the common mistake",
+                    "statements": [
+                      "A cold joint forms when the pad or the lead is not hot enough. It looks dull or rounded like a ball, and it connects poorly."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering",
+                "https://learn.adafruit.com/adafruit-guide-excellent-soldering",
+                "https://en.wikipedia.org/wiki/Soldering"
+              ]
+            }
+          ],
+          "bigIdea": "Heat the pad and the lead together, then add solder. Compare a smooth cone with a dull ball that sits on top of the pad."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Microcontrollers",
+      "lessons": [
+        {
+          "id": "ELEC-13",
+          "title": "HIGH or LOW",
+          "statement": "A digital output pin is a microcontroller pin that the program sets to one of two states, HIGH or LOW.",
+          "atoms": [
+            "A digital output pin is a microcontroller pin that the program sets to one of two states, HIGH or LOW."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-13::output",
+              "term": "Digital output pin",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A digital output pin is a microcontroller pin that the program sets to one of two states, HIGH or LOW.",
+              "atoms": [
+                "A digital output pin is a microcontroller pin that the program sets to one of two states, HIGH or LOW.",
+                "A HIGH pin sits at the supply voltage, such as 5 volts or 3.3 volts, and a LOW pin sits at 0 volts.",
+                "An LED with its resistor, connected from the pin to ground, lights when the pin is HIGH and goes dark when the pin is LOW.",
+                "A digital output cannot hold a voltage between HIGH and LOW."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "A digital output cannot hold a voltage between HIGH and LOW."
+              },
+              "learnerCan": "Predict whether an LED wired from an output pin to ground lights from the state the program sets on the pin.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A digital output pin is a microcontroller pin that the program sets to one of two states, HIGH or LOW.",
+                      "A HIGH pin sits at the supply voltage, such as 5 volts or 3.3 volts, and a LOW pin sits at 0 volts."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "An LED with its resistor, connected from the pin to ground, lights when the pin is HIGH and goes dark when the pin is LOW."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": ["A digital output cannot hold a voltage between HIGH and LOW."]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "HIGH",
+                    "say": "high",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "LOW",
+                    "say": "low",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://docs.arduino.cc/learn/microcontrollers/digital-pins/",
+                "https://learn.sparkfun.com/tutorials/logic-levels",
+                "https://en.wikipedia.org/wiki/General-purpose_input/output"
+              ]
+            }
+          ],
+          "bigIdea": "The program picks one of two voltages. Compare the LED while the pin is HIGH with the same LED after the program sets the pin LOW."
+        },
+        {
+          "id": "ELEC-14",
+          "title": "Why the button reads nonsense",
+          "statement": "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+          "atoms": [
+            "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-14::pullup",
+              "term": "Pull-up resistor",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+              "atoms": [
+                "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+                "An input pin connected to nothing is floating, and it reads HIGH or LOW unpredictably.",
+                "A button wired from the pin to ground pulls the pin LOW while it is pressed.",
+                "Many microcontrollers have built-in pull-up resistors that the program can turn on."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "An input pin connected to nothing is floating, and it reads HIGH or LOW unpredictably."
+              },
+              "learnerCan": "Decide whether an input pin gives a reliable reading while its button is released from whether a pull-up resistor connects the pin to the supply.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+                      "Many microcontrollers have built-in pull-up resistors that the program can turn on."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+                      "A button wired from the pin to ground pulls the pin LOW while it is pressed."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "An input pin connected to nothing is floating, and it reads HIGH or LOW unpredictably."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "HIGH",
+                    "say": "high",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "LOW",
+                    "say": "low",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/pull-up-resistors",
+                "https://docs.arduino.cc/learn/microcontrollers/digital-pins/",
+                "https://en.wikipedia.org/wiki/Pull-up_resistor"
+              ]
+            }
+          ],
+          "bigIdea": "A released button must still leave the pin connected to something. Compare a button pin that has a pull-up resistor with the same pin after the resistor is removed."
+        },
+        {
+          "id": "ELEC-15",
+          "title": "Dimming with only on and off",
+          "statement": "Pulse-width modulation switches a digital pin rapidly between HIGH and LOW to control the average power that the pin delivers.",
+          "atoms": [
+            "Pulse-width modulation switches a digital pin rapidly between HIGH and LOW to control the average power that the pin delivers."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-15::pwm",
+              "term": "Pulse-width modulation",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "Pulse-width modulation switches a digital pin rapidly between HIGH and LOW to control the average power that the pin delivers.",
+              "atoms": [
+                "Pulse-width modulation switches a digital pin rapidly between HIGH and LOW to control the average power that the pin delivers.",
+                "The duty cycle is the percentage of each cycle during which the signal is HIGH.",
+                "A higher duty cycle makes an LED look brighter, because the LED is on for more of each cycle.",
+                "The pin's voltage is never between HIGH and LOW. Only the on-time changes."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "The pin's voltage is never between HIGH and LOW. Only the on-time changes."
+              },
+              "learnerCan": "Rank two pulse-width signals by LED brightness from their duty cycles.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "Pulse-width modulation switches a digital pin rapidly between HIGH and LOW to control the average power that the pin delivers.",
+                      "The duty cycle is the percentage of each cycle during which the signal is HIGH."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "A higher duty cycle makes an LED look brighter, because the LED is on for more of each cycle."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "The pin's voltage is never between HIGH and LOW. Only the on-time changes."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "PWM",
+                    "say": "P W M",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "HIGH",
+                    "say": "high",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "LOW",
+                    "say": "low",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/pulse-width-modulation",
+                "https://docs.arduino.cc/learn/microcontrollers/analog-output/",
+                "https://en.wikipedia.org/wiki/Pulse-width_modulation"
+              ]
+            }
+          ],
+          "bigIdea": "Brightness follows the on-time. Compare a signal that is HIGH for a quarter of each cycle with one that is HIGH for three quarters."
+        },
+        {
+          "id": "ELEC-16",
+          "title": "Turning a voltage into a number",
+          "statement": "An analog-to-digital converter turns the voltage on an input pin into a whole number.",
+          "atoms": [
+            "An analog-to-digital converter turns the voltage on an input pin into a whole number."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-16::adc",
+              "term": "Analog-to-digital conversion",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "An analog-to-digital converter turns the voltage on an input pin into a whole number.",
+              "atoms": [
+                "An analog-to-digital converter turns the voltage on an input pin into a whole number.",
+                "The reading equals the input voltage divided by the reference voltage, multiplied by the largest count.",
+                "A 10-bit converter gives a reading from 0 to 1023.",
+                "A voltage above the reference, but within the pin's rated range, still reads as the largest count."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "A voltage above the reference, but within the pin's rated range, still reads as the largest count."
+              },
+              "learnerCan": "Estimate the reading of a 10-bit converter from the input voltage and the reference voltage. Predict the reading when only the input voltage changes.",
+              "type": "principle",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "the rule",
+                    "statements": [
+                      "An analog-to-digital converter turns the voltage on an input pin into a whole number.",
+                      "The reading equals the input voltage divided by the reference voltage, multiplied by the largest count."
+                    ]
+                  },
+                  {
+                    "beat": "what each part means",
+                    "statements": ["A 10-bit converter gives a reading from 0 to 1023."]
+                  },
+                  {
+                    "beat": "where it stops holding",
+                    "statements": [
+                      "A voltage above the reference, but within the pin's rated range, still reads as the largest count."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/analog-to-digital-conversion",
+                "https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/",
+                "https://docs.arduino.cc/language-reference/en/functions/analog-io/analogReference/",
+                "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+              ]
+            }
+          ],
+          "bigIdea": "The reading is the input's share of the reference. Compare half the reference voltage with the full reference voltage on a 10-bit converter."
+        },
+        {
+          "id": "ELEC-17",
+          "title": "Why a pin cannot run a motor",
+          "statement": "A pin current limit is the largest current that one microcontroller pin can safely supply, from a few milliamperes to about 40 milliamperes depending on the chip.",
+          "atoms": [
+            "A pin current limit is the largest current that one microcontroller pin can safely supply, from a few milliamperes to about 40 milliamperes depending on the chip."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-17::pin-current",
+              "term": "Pin current limit",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A pin current limit is the largest current that one microcontroller pin can safely supply, from a few milliamperes to about 40 milliamperes depending on the chip.",
+              "atoms": [
+                "A pin current limit is the largest current that one microcontroller pin can safely supply, from a few milliamperes to about 40 milliamperes depending on the chip.",
+                "A load that needs more current than the limit, such as a motor, must be switched by a transistor.",
+                "The pin drives the transistor, and the transistor carries the load current from the power supply.",
+                "Drawing more than the rated current from a pin can damage the microcontroller."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "Drawing more than the rated current from a pin can damage the microcontroller."
+              },
+              "learnerCan": "Decide whether a load can connect straight to a microcontroller pin by comparing the current the load needs with the pin's limit.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A pin current limit is the largest current that one microcontroller pin can safely supply, from a few milliamperes to about 40 milliamperes depending on the chip."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "A load that needs more current than the limit, such as a motor, must be switched by a transistor.",
+                      "The pin drives the transistor, and the transistor carries the load current from the power supply."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "Drawing more than the rated current from a pin can damage the microcontroller."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://docs.arduino.cc/learn/microcontrollers/digital-pins/",
+                "https://learn.sparkfun.com/tutorials/transistors",
+                "https://docs.arduino.cc/learn/electronics/transistor-motor-control/"
+              ]
+            }
+          ],
+          "bigIdea": "Compare the load's current with the pin's limit. Compare an LED that needs 5 milliamperes with a motor that needs 200."
+        },
+        {
+          "id": "ELEC-18",
+          "title": "Many devices on two wires",
+          "statement": "An I2C bus connects a microcontroller to many devices with just two signal wires.",
+          "atoms": [
+            "An I2C bus connects a microcontroller to many devices with just two signal wires."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-18::i2c",
+              "term": "I2C bus",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "An I2C bus connects a microcontroller to many devices with just two signal wires.",
+              "atoms": [
+                "An I2C bus connects a microcontroller to many devices with just two signal wires.",
+                "The two wires are the data line, called SDA, and the clock line, called SCL.",
+                "Each device on the bus has its own address, and the controller starts every message with the address of the device it wants.",
+                "Two devices with the same address on one bus cannot be told apart."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "Two devices with the same address on one bus cannot be told apart."
+              },
+              "learnerCan": "Decide whether a set of devices can share one I2C bus by checking that every device has a different address.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "An I2C bus connects a microcontroller to many devices with just two signal wires.",
+                      "The two wires are the data line, called SDA, and the clock line, called SCL."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "Each device on the bus has its own address, and the controller starts every message with the address of the device it wants."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "Two devices with the same address on one bus cannot be told apart."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "I2C",
+                    "say": "I two C",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "SDA",
+                    "say": "S D A",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "SCL",
+                    "say": "S C L",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/i2c",
+                "https://docs.arduino.cc/learn/communication/wire/",
+                "https://en.wikipedia.org/wiki/I%C2%B2C"
+              ]
+            }
+          ],
+          "bigIdea": "The address picks the device. Compare a sensor and a display that have different addresses with two sensors that share one address."
+        }
+      ]
+    }
+  ],
+  "depth": "working",
+  "audience": "Beginners who want to build their own circuits"
+}

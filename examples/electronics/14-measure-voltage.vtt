@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:01.031 --> 00:00:04.602
+A voltage measurement reads the
+difference between two points.
+
+00:00:04.602 --> 00:00:07.665
+The multimeter's probes touch
+both ends of the component,
+
+00:00:07.665 --> 00:00:09.762
+so the meter sits in parallel.
+
+00:00:09.762 --> 00:00:13.463
+For a lamp's voltage,
+touch one probe to each end of the lamp.
+
+00:00:13.463 --> 00:00:15.771
+The circuit stays connected and powered.
+
+00:00:15.771 --> 00:00:18.868
+A voltage measurement
+connects across the component,
+
+00:00:18.868 --> 00:00:22.867
+and the meter's very high
+resistance passes almost no current.
+
+00:00:22.867 --> 00:00:24.619
+A current measurement instead breaks
+
+00:00:24.619 --> 00:00:26.583
+the circuit and connects in line.

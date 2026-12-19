@@ -1,0 +1,240 @@
+{
+  "courseName": "Electronics from the first circuit to a microcontroller",
+  "courseCode": "ELEC",
+  "subject": "Electronics",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Circuit basics",
+      "lessons": [
+        {
+          "id": "ELEC-1",
+          "title": "Will the LED light?",
+          "statement": "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+          "atoms": [
+            "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-1::loop",
+              "term": "Closed circuit",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+              "atoms": [
+                "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+                "Current flows only while the loop is complete.",
+                "A break anywhere in the loop makes an open circuit, and the current stops everywhere in that loop."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "A break anywhere in the loop makes an open circuit, and the current stops everywhere in that loop."
+              },
+              "learnerCan": "Decide whether an LED in a drawn battery circuit lights by tracing whether the loop from one battery terminal back to the other is complete.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A closed circuit is a complete loop that lets electric current flow from one terminal of a power source, through the components, and back to the other terminal.",
+                      "Current flows only while the loop is complete."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": ["Current flows only while the loop is complete."]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "A break anywhere in the loop makes an open circuit, and the current stops everywhere in that loop."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/what-is-a-circuit",
+                "https://en.wikipedia.org/wiki/Electrical_network"
+              ]
+            }
+          ],
+          "bigIdea": "Trace the loop. Compare two drawings of a battery, a resistor and an LED, with one wire removed in the second drawing."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Components",
+      "lessons": [
+        {
+          "id": "ELEC-5",
+          "title": "Which resistor does the LED need?",
+          "statement": "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value.",
+          "atoms": [
+            "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-5::led-resistor",
+              "term": "Current-limiting resistor",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value.",
+              "atoms": [
+                "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value.",
+                "To choose the resistor, subtract the LED's forward voltage from the supply voltage, then divide the result by the current you want.",
+                "A typical red LED has a forward voltage of about 2 volts and a safe working current of about 20 milliamperes.",
+                "An LED connected to a supply without a resistor can draw too much current and burn out."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "misrule",
+                "mistakenBelief": "An LED can connect straight to a battery because the LED limits its own current."
+              },
+              "learnerCan": "Calculate the series resistor for an LED from the supply voltage, the LED's forward voltage and the current you want.",
+              "type": "procedure",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "when to use it",
+                    "statements": [
+                      "A current-limiting resistor is a resistor connected in series with an LED to keep the LED's current at a safe value."
+                    ]
+                  },
+                  {
+                    "beat": "the steps on a worked case",
+                    "statements": [
+                      "To choose the resistor, subtract the LED's forward voltage from the supply voltage, then divide the result by the current you want.",
+                      "A typical red LED has a forward voltage of about 2 volts and a safe working current of about 20 milliamperes."
+                    ]
+                  },
+                  {
+                    "beat": "the common mistake",
+                    "statements": [
+                      "An LED connected to a supply without a resistor can draw too much current and burn out."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "LED",
+                    "say": "L E D",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds",
+                "https://learn.sparkfun.com/tutorials/resistors",
+                "https://learn.adafruit.com/all-about-leds",
+                "https://en.wikipedia.org/wiki/LED_circuit"
+              ]
+            }
+          ],
+          "bigIdea": "Subtract, then divide. Work the resistor for a red LED on a 5 volt supply, then show what happens with no resistor."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Microcontrollers",
+      "lessons": [
+        {
+          "id": "ELEC-14",
+          "title": "Why the button reads nonsense",
+          "statement": "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+          "atoms": [
+            "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it."
+          ],
+          "introMisconception": null,
+          "topics": [
+            {
+              "id": "ELEC-14::pullup",
+              "term": "Pull-up resistor",
+              "grain": "standalone",
+              "parentId": null,
+              "definition": "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+              "atoms": [
+                "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+                "An input pin connected to nothing is floating, and it reads HIGH or LOW unpredictably.",
+                "A button wired from the pin to ground pulls the pin LOW while it is pressed.",
+                "Many microcontrollers have built-in pull-up resistors that the program can turn on."
+              ],
+              "example": null,
+              "closing": {
+                "mode": "bound",
+                "scopeLimit": "An input pin connected to nothing is floating, and it reads HIGH or LOW unpredictably."
+              },
+              "learnerCan": "Decide whether an input pin gives a reliable reading while its button is released from whether a pull-up resistor connects the pin to the supply.",
+              "type": "concept",
+              "kit": {
+                "beats": [
+                  {
+                    "beat": "name and definition",
+                    "statements": [
+                      "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+                      "Many microcontrollers have built-in pull-up resistors that the program can turn on."
+                    ]
+                  },
+                  {
+                    "beat": "one example and why",
+                    "statements": [
+                      "A pull-up resistor connects an input pin to the supply voltage, so that the pin reads HIGH when nothing else drives it.",
+                      "A button wired from the pin to ground pulls the pin LOW while it is pressed."
+                    ]
+                  },
+                  {
+                    "beat": "nearest contrast",
+                    "statements": [
+                      "An input pin connected to nothing is floating, and it reads HIGH or LOW unpredictably."
+                    ]
+                  }
+                ],
+                "otherNames": [],
+                "sayAs": [
+                  {
+                    "text": "HIGH",
+                    "say": "high",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  },
+                  {
+                    "text": "LOW",
+                    "say": "low",
+                    "form": "soundsLike",
+                    "source": "owner",
+                    "caseSensitive": true
+                  }
+                ],
+                "exhibits": [],
+                "imageKind": "drawn"
+              },
+              "sources": [
+                "https://learn.sparkfun.com/tutorials/pull-up-resistors",
+                "https://docs.arduino.cc/learn/microcontrollers/digital-pins/",
+                "https://en.wikipedia.org/wiki/Pull-up_resistor"
+              ]
+            }
+          ],
+          "bigIdea": "A released button must still leave the pin connected to something. Compare a button pin that has a pull-up resistor with the same pin after the resistor is removed."
+        }
+      ]
+    }
+  ],
+  "depth": "working",
+  "audience": "Beginners who want to build their own circuits"
+}
